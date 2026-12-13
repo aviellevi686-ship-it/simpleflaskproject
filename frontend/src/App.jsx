@@ -84,7 +84,9 @@ export default function App() {
       ) : (
         <TodoList todos={todos} onToggle={handleToggle} onDelete={handleDelete} />
       )}
+	<footer>Built by Aviel</footer>
     </main>
   )
 }
+
 
