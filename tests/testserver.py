@@ -13,7 +13,7 @@ BASE_URL = "http://backend:5000"  # the compose service name
 
 
 def try_create():
-    payload = json.dumps({"title": "Buy milk"}).encode()
+    payload = json.dumps({"title": "Buy groceries"}).encode()
     req = urllib.request.Request(
         f"{BASE_URL}/api/todos",
         data=payload,
