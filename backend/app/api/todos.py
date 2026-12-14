@@ -70,3 +70,10 @@ def delete_todo(todo_id):
     db.session.commit()
     # 204 responses carry no body.
     return "", 204
+
+
+@bp.get("/count")
+def count_todos():
+    """GET /api/todos/count -> 200, total count of todos."""
+    todos = db.session.scalars(db.select(Todo)).all()
+    return jsonify({"count": len(todos)}), 200
